@@ -1,0 +1,6 @@
+NUESTRO AMOR SIN FRONTERAS
+1. Descomprime el ZIP. Abre index.html en Chrome o Edge para probar.
+2. Coloca hasta seis fotos JPG en fotos/ con nombres foto1.jpg hasta foto6.jpg. Los espacios sin fotos muestran un marcador. No cambies las extensiones sin modificar script.js.
+3. Edita la carta en index.html y las 90 razones en script.js si deseas personalizarlas. El inicio se cuenta desde medianoche de Colombia (hora asumida). La carta se habilita el 12 de diciembre de 2026 a medianoche de Colombia. Para probar antes, cambia temporalmente anniversary en script.js y luego restaura la fecha.
+4. Crea una cuenta en github.com y un repositorio público llamado nuestro-amor. Sube index.html, style.css, script.js y la carpeta fotos (no el ZIP). En Settings > Pages, selecciona Deploy from a branch, main, / (root), Save. Espera a que GitHub muestre el enlace.
+5. Envía el enlace a Tati. El sitio no está publicado todavía. GitHub Pages es público: no subas fotos o textos privados sin consentimiento. La carta tiene un bloqueo visual, no seguridad real: el código fuente permite leerla antes. La canción abre una búsqueda en Spotify, no incluye audio ni reproducción automática.
